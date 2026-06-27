@@ -1,0 +1,64 @@
+extends ../layouts/pages-layout
+
+block title
+  - var title = 'gta'
+
+block content
+  header
+    .gta-box
+      .container-xl.p-0
+        .container
+          .row
+            .col-xxl-6.col-xl-6.col-lg-6.col-md-12
+              .hero-section.pt-5
+                h1.hero-title.text-white.m-0 Dota 2
+                p.hero-desc.text-white.my-5
+                  | Dota 2 — компьютерная игра по сети...
+                p.hero-desc.text-white
+                  | В игре участвуют две команды по 5 человек...
+			.img-mobile
+        img(src="./img/pic/dota-big.png" alt="")
+	
+	main
+		section.gallery.pt-5
+			.container-xl.p-0
+				.container
+					h1.gallery-title Галерея
+
+					.swiper.mySwiper
+						.swiper-wrapper
+							.swiper-slide
+								img(src="./img/pic/slides/dota-slide-1.png")
+							.swiper-slide
+								img(src="./img/pic/slides/dota-slide-2.png")
+						.swiper-button-next
+						.swiper-button-prev
+		section.arcticles.py-5
+      .container-xl.p-0
+        .container
+          .row
+            .col-md-4
+              .card
+                .card-body
+									img.card-img-top.mb-4(src="./img/pic/articles/dota-article-1.png")
+									h5.card-title Заголовок новости 1
+									p.card-text
+                    | Описание новости 1
+                  a.btn.btn-primary(href="#") Читать
+						.col-md-4
+              .card
+                .card-body
+									img.card-img-top.mb-4(src="./img/pic/articles/dota-article-2.png")
+									h5.card-title Заголовок новости 1
+									p.card-text
+                    | Описание новости 1
+                  a.btn.btn-primary(href="#") Читать
+						.col-md-4
+              .card
+                .card-body
+									img.card-img-top.mb-4(src="./img/pic/articles/dota-article-3.png")
+									h5.card-title Заголовок новости 1
+									p.card-text
+                    | Описание новости 1
+                  a.btn.btn-primary(href="#") Читать
+						
